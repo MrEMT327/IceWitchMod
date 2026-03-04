@@ -1,0 +1,13 @@
+{
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.10.7-hotspot"
+    },
+    {
+      "name": "JavaSE-1.8",
+      "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.10.7-hotspot"
+    }
+  ],
+  "java.configuration.defaultRuntime": "JavaSE-17"
+}
